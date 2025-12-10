@@ -1,0 +1,29 @@
+@use "../../styles/variables" as *;
+
+.Box-Impact {
+  width: 20%;
+  height: 14rem;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 2rem;
+  border-radius: 8px;
+
+  h6 {
+    font-size: 3em;
+    color: $primary;
+  }
+
+  p {
+    font-size: 1.2em;
+    font-weight: 500;
+  }
+}
+
+@media (max-width: 1020px) {
+  .Box-Impact {
+    width: 100%;
+  }
+}

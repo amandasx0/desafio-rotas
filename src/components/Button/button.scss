@@ -1,0 +1,29 @@
+@use "../../styles/variables" as *;
+
+.Button {
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  width: 14rem;
+  height: 3.5rem;
+  font-size: 18px;
+
+  &.contained {
+    background-color: $primary;
+    color: #fff;
+    border: none;
+  }
+
+  &.outlined {
+    background: none;
+    color: $primary;
+    border: 2px solid $primary;
+  }
+}
+
+@media (max-width: 1020px) {
+  .Button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,77 @@
+@use "../../styles/variables" as *;
+
+footer {
+  background-color: #0b0b0b;
+  color: white;
+}
+
+.Box-Section {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  padding: 2rem 0;
+  border-bottom: 1px solid black;
+
+  section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    p {
+      font-size: 14px;
+      font-weight: 400;
+    }
+
+    h6 {
+      font-size: 1em;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 400;
+      color: white;
+    }
+  }
+}
+
+.Box-Information {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.Box-Image-Footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  img {
+    background-color: $primary;
+    padding: 8px;
+    border-radius: 20%;
+    border: 1px solid black;
+  }
+}
+
+.Text-Footer {
+  text-align: center;
+  padding: 2rem 0;
+  font-size: 14px;
+}
+
+@media (max-width: 1020px) {
+  .Box-Section {
+    flex-wrap: wrap;
+
+    section:not(:first-child) {
+      margin-top: 3rem;
+    }
+  }
+
+  .Box-Image-Footer {
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+}

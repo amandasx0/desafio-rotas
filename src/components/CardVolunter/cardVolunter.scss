@@ -1,0 +1,39 @@
+.Box-Card-Volunter {
+    border: 1px solid black;
+    width: 32%;
+    height: 10rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+
+    h6 {
+        font-size: 1.5em;
+    }
+
+    p {
+        width: 50%;
+    }
+}
+
+@media (max-width: 1020px) {
+  .Box-Card-Volunter {
+    width: 100%;
+  }
+}
+
+@media (max-width: 425px) {
+  .Box-Card-Volunter {
+    width: 100%;
+
+    h6 {
+        font-size: 1em;
+    }
+
+    p {
+        width: 100%;
+    }
+  }
+}

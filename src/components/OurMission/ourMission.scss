@@ -1,0 +1,44 @@
+@use "../../styles/variables" as *;
+
+.Container-Our-Mission {
+  background-color: $primary;
+  padding: 4rem 0;
+  color: #fff;
+
+  h2 {
+    font-size: 3.5em;
+  }
+}
+
+.Description-Our-Mission {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-top: 1rem;
+}
+
+.Box-Cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+}
+
+@media (max-width: 1020px) {
+  .Container-Our-Mission {
+    h2 {
+      text-align: center;
+      font-size: 2.7em;
+    }
+  }
+  .Description-Our-Mission {
+    font-size: 1.2em;
+    text-align: center;
+  }
+
+  .Box-Cards {
+    flex-wrap: wrap;
+
+    div:not(:first-child) {
+      margin-top: 1.5rem;
+    }
+  }
+}

@@ -1,0 +1,41 @@
+.Container-Our-Impact {
+  padding: 4rem 0;
+
+  h2 {
+    font-size: 3.5em;
+  }
+}
+
+.Description-Our-Impact {
+  font-size: 1.5em;
+  font-weight: 400;
+  margin-top: 1rem;
+}
+
+.Box-Card-Impact {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+}
+
+@media (max-width: 1020px) {
+  .Container-Our-Impact {
+    h2 {
+      font-size: 2.7em;
+      text-align: center;
+    }
+  }
+
+  .Description-Our-Impact {
+    font-size: 1.2em;
+    text-align: center;
+  }
+
+  .Box-Card-Impact {
+    flex-wrap: wrap;
+
+    div:not(:first-child) {
+      margin-top: 1.5rem;
+    }
+  }
+}

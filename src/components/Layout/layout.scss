@@ -1,0 +1,11 @@
+.layout {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+@media (max-width: 1020px) {
+  .layout {
+    padding: 0 1rem;
+  }
+}

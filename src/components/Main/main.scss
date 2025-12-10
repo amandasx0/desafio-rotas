@@ -1,0 +1,87 @@
+@use "../../styles/variables" as *;
+
+.Container-Main {
+  display: flex;
+  justify-content: space-between;
+  margin: 4rem 0;
+}
+
+.Box-All-Main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+  h1 {
+    font-size: 4.5em;
+    width: 75%;
+  }
+}
+
+.Description-Main {
+  font-size: 1.5rem;
+  width: 65%;
+  line-height: 2.3rem;
+}
+
+.Box-Icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e5e5e5;
+  border-radius: 40px;
+  width: 13rem;
+  height: 3.4rem;
+
+  img {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+  }
+
+  p {
+    font-weight: 600;
+  }
+}
+
+.Box-Button {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 1020px) {
+  .Box-All-Main {
+    align-items: center;
+    width: 100%;
+    h1 {
+      font-size: 2.7em;
+      text-align: center;
+      width: 100%;
+    }
+  }
+
+  .Box-Icon {
+    margin-bottom: 1rem;
+  }
+
+  .Description-Main {
+    width: 100%;
+    font-size: 1.2em;
+    text-align: center;
+    margin-top: 1rem;
+  }
+
+  .Box-Button {
+    width: 100%;
+    flex-direction: column;
+    margin-top: 1rem;
+
+    button:not(:first-child) {
+      margin-top: 1rem;
+    }
+  }
+
+  .Image-Person {
+    display: none;
+  }
+}
